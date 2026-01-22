@@ -7,9 +7,18 @@ import lombok.experimental.Accessors;
 @Accessors(chain = true)
 public class Operation {
 
+    /**
+     * 列名
+     */
     private String columnName;
 
+    /**
+     * 操作符
+     */
     private String operator;
 
+    /**
+     * 值
+     */
     private Object value;
 }

@@ -9,6 +9,12 @@ import java.util.Locale;
 
 public class FunctionUtil {
 
+    /**
+     * 获取字段名称
+     *
+     * @param fn fn
+     * @return String
+     */
     public static String fnToFieldName(SFunction fn) {
         try {
             Method method = fn.getClass().getDeclaredMethod("writeReplace");
@@ -21,6 +27,12 @@ public class FunctionUtil {
         }
     }
 
+    /**
+     * 方法名转换成属性名
+     *
+     * @param name name
+     * @return String
+     */
     public static String methodToProperty(String name) {
         if (name.startsWith("is")) {
             name = name.substring(2);

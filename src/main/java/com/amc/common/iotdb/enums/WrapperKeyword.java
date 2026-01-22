@@ -2,8 +2,9 @@ package com.amc.common.iotdb.enums;
 
 import com.amc.common.iotdb.segment.ISqlSegment;
 
+@SuppressWarnings("unused")
 public enum WrapperKeyword implements ISqlSegment {
-    APPLY((String)null);
+    APPLY(null);
 
     private final String keyword;
 
@@ -11,7 +12,7 @@ public enum WrapperKeyword implements ISqlSegment {
         return this.keyword;
     }
 
-    private WrapperKeyword(final String keyword) {
+    WrapperKeyword(final String keyword) {
         this.keyword = keyword;
     }
 }
